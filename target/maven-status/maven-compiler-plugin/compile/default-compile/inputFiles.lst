@@ -1,0 +1,17 @@
+/Users/mac/code/Real-Time Chat/src/main/java/com/example/realtimechat/config/DataInitializer.java
+/Users/mac/code/Real-Time Chat/src/main/java/com/example/realtimechat/security/JwtUtil.java
+/Users/mac/code/Real-Time Chat/src/main/java/com/example/realtimechat/dto/RegisterRequest.java
+/Users/mac/code/Real-Time Chat/src/main/java/com/example/realtimechat/config/WebSocketConfig.java
+/Users/mac/code/Real-Time Chat/src/main/java/com/example/realtimechat/service/ChatService.java
+/Users/mac/code/Real-Time Chat/src/main/java/com/example/realtimechat/repository/UserRepository.java
+/Users/mac/code/Real-Time Chat/src/main/java/com/example/realtimechat/security/SecurityConfig.java
+/Users/mac/code/Real-Time Chat/src/main/java/com/example/realtimechat/service/UserService.java
+/Users/mac/code/Real-Time Chat/src/main/java/com/example/realtimechat/repository/MessageRepository.java
+/Users/mac/code/Real-Time Chat/src/main/java/com/example/realtimechat/controller/ChatController.java
+/Users/mac/code/Real-Time Chat/src/main/java/com/example/realtimechat/dto/ChatMessage.java
+/Users/mac/code/Real-Time Chat/src/main/java/com/example/realtimechat/model/User.java
+/Users/mac/code/Real-Time Chat/src/main/java/com/example/realtimechat/RealtimeChatApplication.java
+/Users/mac/code/Real-Time Chat/src/main/java/com/example/realtimechat/dto/LoginRequest.java
+/Users/mac/code/Real-Time Chat/src/main/java/com/example/realtimechat/controller/AuthController.java
+/Users/mac/code/Real-Time Chat/src/main/java/com/example/realtimechat/security/JwtAuthenticationFilter.java
+/Users/mac/code/Real-Time Chat/src/main/java/com/example/realtimechat/model/Message.java
